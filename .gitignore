@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Trae IDE metadata
+.trae/
+
+# Build and distribution artifacts
+build/
+dist/
+*.exe
+*.rar
+
+# Logs and temporary files
+*.log
+*.tmp
+*.tmp.pdf
+
+# Example and sample data
+sample.xlsx
+testpdf/
+
+# PDF processing working directories
+pdf/单页PDF文件夹/
+pdf/已处理PDF文件夹/
+pdf/表格输出文件夹/
+pdf/日志文件夹/
+pdf/识别切图文件夹/
+
+# Generated region images
+pdf/**/*.png
+
+# OS junk
+.DS_Store
+Thumbs.db

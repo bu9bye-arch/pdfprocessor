@@ -1,0 +1,27 @@
+{
+  "regions": [
+    {
+      "name": "订单号位置",
+      "x1": 35,
+      "y1": 1632,
+      "x2": 791,
+      "y2": 1778,
+      "width": 756,
+      "height": 146,
+      "center_x": 413,
+      "center_y": 1705
+    }
+  ],
+  "image_path": "./pdf/识别切图文件夹\\d4e813b5-0e8c-48ca-bf31-ab929e8b2864_page_001.png",
+  "scale_factor": 0.336283185840708,
+  "max_dimensions": {
+    "width": 854,
+    "height": 608
+  },
+  "image_dimensions": {
+    "width": 1205,
+    "height": 1808
+  },
+  "reference_width": 1205,
+  "reference_height": 1808
+}
